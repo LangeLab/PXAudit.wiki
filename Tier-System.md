@@ -1,5 +1,3 @@
-# Tier System
-
 ## FAIR ladder
 
 PXAudit scores each dataset on a 7-tier FAIR ladder. Every tier adds one requirement to the previous; a dataset must meet all criteria up to and including the tier it claims.
