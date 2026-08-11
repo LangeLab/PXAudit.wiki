@@ -1,7 +1,5 @@
 # PXAudit
 
-Welcome to PXAudit.
-
 I made PXAudit because I was checking PRIDE submissions by hand and got tired of repeating the same steps. I also wanted the result to still be there when I came back to a dataset, instead of piecing the same check together again.
 
 PXAudit reads project metadata and file listings from the [PRIDE Archive](https://www.ebi.ac.uk/pride/). It does not download raw data or result files. Each completed audit produces:
@@ -96,7 +94,7 @@ Default and `--refresh` runs may use compatible stale cache entries after a live
 
 ## Current scope
 
-PXAudit 0.5.1 queries PRIDE for canonical `PXD` accessions. Safe identifiers from MassIVE, jPOST, iProX, and other repositories are accepted for storage but score `Unverifiable`; PXAudit does not pretend that PRIDE supplied evidence for them.
+PXAudit 0.5.2 queries PRIDE for canonical `PXD` accessions. Safe identifiers from MassIVE, jPOST, iProX, and other repositories are accepted for storage but score `Unverifiable`; PXAudit does not pretend that PRIDE supplied evidence for them.
 
 ## Find the detail you need
 
